@@ -1,7 +1,7 @@
 **Project Name:** FitMatch \
 **Version:** 1.0 \
 **Date:** 2026-11-15 \
-**Purpose:** Test plan for the FitMatch application
+**Purpose:** Requirements test plan for the FitMatch application
 
 ## Actors
 
