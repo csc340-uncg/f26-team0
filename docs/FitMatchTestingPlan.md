@@ -18,13 +18,13 @@
 3. P1 creates a new service S1 with searchable criteria (title, category, description).
 4. P1 logs out.
 
-#### 2. Customer: US‑CUST‑001 — Register & manage profile
+#### 2. Customer: US‑1 — Register & manage profile
 
 1. Customer C1 logs in for the first time and creates a profile.
 2. C1 edits their profile to add preferences.
 3. C1 exits.
 
-#### 3. Customer: US‑CUST‑003 — Book a training session, US‑CUST‑004 — Write a review after a session
+#### 3. Customer: US‑3 — Book a training session, US‑4 — Write a review after a session
 
 1. Customer C2 logs in for the first time and creates a profile.
 2. C2 edits their profile to add preferences.
@@ -33,10 +33,10 @@
 5. C2 writes a review R1 for the session and submits it.
 6. The review R1 is saved and visible to other customers.
 
-#### 4. Customer: US‑CUST‑002 — Search for providers
+#### 4. Customer: US‑2 — Browse trainers by goal category
 
 1. Customer C1 logs in and navigates to the search page.
-2. C1 enters search criteria (e.g., location, service type).
+2. C1 enters search criteria (e.g., training type).
 3. C1 views the list of providers matching the criteria.
 4. C1 selects a provider P1 to view their profile, service S1, and review R1.
 5. C1 books a session with provider P1 for service S1 at a specific time.
